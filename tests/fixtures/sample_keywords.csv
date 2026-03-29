@@ -1,0 +1,51 @@
+keyword_id,spelling,content_tagged_to
+1,mathematics,52
+2,maths,56
+3,math,3
+4,physics,80
+5,phyics,2
+6,physic,5
+7,chemistry,45
+8,chem,12
+9,chemisty,3
+10,biology,70
+11,bio,30
+12,biologie,4
+13,computer science,90
+14,cs,20
+15,comp sci,8
+16,programming,110
+17,coding,85
+18,code,60
+19,machine learning,130
+20,ml,40
+21,deep learning,95
+22,dl,15
+23,artificial intelligence,88
+24,ai,75
+25,data science,100
+26,data sci,10
+27,statistics,65
+28,stats,35
+29,calculus,55
+30,calc,8
+31,algebra,50
+32,geometry,42
+33,trigonometry,18
+34,trig,5
+35,linear algebra,60
+36,lin alg,7
+37,differential equations,25
+38,diff eq,4
+39,probability,48
+40,prob,9
+41,economics,72
+42,econ,22
+43,finance,66
+44,accounting,38
+45,psychology,82
+46,psych,28
+47,philosophy,44
+48,history,91
+49,hist,11
+50,geography,36

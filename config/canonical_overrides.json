@@ -1,0 +1,4 @@
+{
+  "_comment": "Manual canonical overrides. Each entry forces a specific spelling to be canonical for its cluster regardless of scoring. Version-controlled — every change should have a commit message explaining the business reason.",
+  "overrides": []
+}

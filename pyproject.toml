@@ -1,0 +1,64 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semantic-keyword-canonicalization"
+version = "0.1.0"
+description = "Cluster and canonicalize semantically similar keywords at scale using embeddings + ANN + graph clustering"
+requires-python = ">=3.11"
+license = {text = "Apache-2.0"}
+dependencies = [
+    # Core data
+    "pandas>=2.1.0,<3.0",
+    "numpy>=1.26.0,<2.0",
+    "scipy>=1.11.0,<2.0",
+    # Embeddings
+    "sentence-transformers>=2.7.0,<3.0",
+    "torch>=2.2.0",
+    # ANN — swap faiss-cpu for faiss-gpu if CUDA is available
+    "faiss-cpu>=1.7.4",
+    # Graph + Clustering
+    "igraph>=0.11.0,<1.0",
+    "leidenalg>=0.10.0",
+    "hdbscan>=0.8.33",
+    "scikit-learn>=1.4.0,<2.0",
+    # Config + Logging
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0.0",
+    "structlog>=24.1.0",
+    # Validation
+    "pydantic>=2.6.0,<3.0",
+    # CLI
+    "click>=8.1.0",
+    "rich>=13.7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=4.1.0",
+    "umap-learn>=0.5.6",
+    "matplotlib>=3.8.0",
+    "ipykernel>=6.0.0",
+]
+gpu = [
+    # Install instead of faiss-cpu when CUDA is available
+    # pip uninstall faiss-cpu && pip install faiss-gpu
+    "faiss-gpu>=1.7.4",
+]
+
+[project.scripts]
+canonicalize = "scripts.run_pipeline:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*", "scripts*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

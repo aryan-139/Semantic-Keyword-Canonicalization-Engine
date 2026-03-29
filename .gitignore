@@ -1,3 +1,12 @@
+# ── Project-specific ──────────────────────────────────────────────────────────
+# Cached ML artifacts (large binary files — do not commit)
+artifacts/
+# Pipeline outputs (generated — do not commit)
+data/outputs/
+data/processed/
+# Environment
+.env
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

@@ -1,0 +1,61 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Semantic Keyword Canonicalization Engine — Default Configuration
+# All tunable parameters live here. No magic numbers in source code.
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Embedding ────────────────────────────────────────────────────────────────
+embedding:
+  model: "BAAI/bge-small-en-v1.5"
+  # Instruction prefix used by BGE models to improve retrieval quality
+  instruction: "Represent this sentence for retrieval: "
+  batch_size: 512          # reduce to 128 if OOM on CPU
+  device: "auto"           # "auto" | "cpu" | "cuda" | "mps"
+  normalize: true          # L2-normalize outputs → cosine sim = inner product
+  cache_path: "artifacts/embeddings.npy"
+
+# ── FAISS Index ───────────────────────────────────────────────────────────────
+faiss:
+  nlist: 256               # number of IVF cells; sqrt(100K) ≈ 316, use 256
+  nprobe: 32               # cells to probe at query time; ~12% of nlist
+  index_path: "artifacts/faiss_index.bin"
+
+# ── k-NN Graph ────────────────────────────────────────────────────────────────
+graph:
+  k: 20                    # neighbors per keyword
+  similarity_threshold: 0.82   # minimum cosine similarity to form an edge
+  short_keyword_threshold: 0.92 # stricter threshold for keywords ≤ 3 chars
+  short_keyword_max_len: 3
+  graph_path: "artifacts/knn_graph.npz"
+
+# ── Leiden Clustering ─────────────────────────────────────────────────────────
+clustering:
+  leiden_resolution: 0.8   # lower = larger clusters; higher = finer clusters
+  leiden_seed: 42           # fixed seed for reproducibility
+  max_cluster_size: 200     # clusters larger than this trigger sub-division
+  sub_divide_resolution: 1.2   # resolution used when sub-dividing large clusters
+  min_intra_sim_for_split: 0.75 # split large cluster if mean intra-sim drops below this
+
+# ── Canonical Selection ───────────────────────────────────────────────────────
+canonical:
+  weights:
+    content: 0.70           # normalized content_tagged_to count
+    normalized_form: 0.15   # is the spelling clean (no caps, no special chars)?
+    length_penalty: 0.10    # penalize very short abbreviations
+    centrality: 0.05        # eigenvector centrality in cluster subgraph
+  min_length_for_no_penalty: 4  # keywords shorter than this get a 0.5 length penalty
+  overrides_path: "config/canonical_overrides.json"
+
+# ── Output Paths ──────────────────────────────────────────────────────────────
+output:
+  canonical_mapping: "data/outputs/canonical_mapping.csv"
+  cluster_audit: "data/outputs/cluster_audit.jsonl"
+  singleton_report: "data/outputs/singleton_keywords.csv"
+  log_path: "data/outputs/pipeline_run.log"
+
+# ── Quality Validation ────────────────────────────────────────────────────────
+validation:
+  min_mean_intra_cluster_sim: 0.80   # flag clusters below this
+  min_silhouette_score: 0.45         # run on 10K sample
+  silhouette_sample_size: 10000
+  max_singleton_fraction: 0.05       # warn if >5% of keywords are singletons
+  max_top_cluster_fraction: 0.01     # warn if top cluster holds >1% of keywords
