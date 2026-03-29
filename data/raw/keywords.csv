@@ -1,0 +1,251 @@
+keyword_id,spelling,content_tagged_to
+1,mathematics,520
+2,maths,560
+3,math,30
+4,maths education,15
+5,physics,800
+6,phyics,20
+7,physic,50
+8,physical science,40
+9,chemistry,450
+10,chem,120
+11,chemisty,30
+12,chemical science,25
+13,biology,700
+14,bio,300
+15,biologie,40
+16,biological science,35
+17,computer science,900
+18,cs,200
+19,comp sci,80
+20,computing,150
+21,programming,1100
+22,coding,850
+23,code,600
+24,software development,400
+25,machine learning,1300
+26,ml,400
+27,deep learning,950
+28,dl,150
+29,artificial intelligence,880
+30,ai,750
+31,data science,1000
+32,data sci,100
+33,data analytics,600
+34,data analysis,550
+35,statistics,650
+36,stats,350
+37,statistical analysis,200
+38,calculus,550
+39,calc,80
+40,differential calculus,60
+41,algebra,500
+42,linear algebra,600
+43,abstract algebra,80
+44,geometry,420
+45,trigonometry,180
+46,trig,50
+47,probability,480
+48,prob,90
+49,probability theory,120
+50,economics,720
+51,econ,220
+52,economic theory,100
+53,microeconomics,150
+54,macroeconomics,140
+55,finance,660
+56,financial analysis,200
+57,fintech,180
+58,accounting,380
+59,accountancy,120
+60,bookkeeping,90
+61,psychology,820
+62,psych,280
+63,psychological science,60
+64,cognitive psychology,90
+65,philosophy,440
+66,history,910
+67,hist,110
+68,world history,150
+69,historical studies,80
+70,geography,360
+71,geo,80
+72,geographics,30
+73,literature,500
+74,lit,150
+75,literary studies,70
+76,english literature,130
+77,music,680
+78,musical theory,80
+79,music theory,120
+80,music education,90
+81,art,590
+82,arts,450
+83,fine art,110
+84,visual art,95
+85,design,700
+86,graphic design,350
+87,web design,280
+88,ux design,200
+89,ui design,190
+90,product design,160
+91,engineering,850
+92,eng,100
+93,mechanical engineering,200
+94,mech eng,60
+95,electrical engineering,220
+96,elec eng,55
+97,civil engineering,180
+98,software engineering,600
+99,software eng,80
+100,medical science,300
+101,medicine,650
+102,med,180
+103,clinical medicine,90
+104,nursing,280
+105,nutrition,320
+106,dietetics,80
+107,health science,200
+108,public health,250
+109,fitness,480
+110,exercise science,100
+111,gym,300
+112,workout,420
+113,exercise,400
+114,yoga,350
+115,meditation,300
+116,mindfulness,280
+117,wellness,350
+118,mental health,600
+119,mental wellness,200
+120,wellbeing,280
+121,entrepreneurship,450
+122,startup,500
+123,startups,480
+124,business,750
+125,biz,150
+126,business management,300
+127,management,450
+128,leadership,500
+129,project management,400
+130,product management,380
+131,marketing,700
+132,digital marketing,550
+133,social media marketing,300
+134,content marketing,280
+135,seo,450
+136,search engine optimization,200
+137,photography,600
+138,photo,400
+139,photographie,50
+140,videography,300
+141,video production,200
+142,filmmaking,250
+143,cinema,300
+144,film studies,100
+145,writing,650
+146,content writing,350
+147,copywriting,300
+148,blogging,400
+149,blog,380
+150,journalism,350
+151,public speaking,300
+152,communication,450
+153,communication skills,280
+154,language learning,400
+155,linguistics,200
+156,english,500
+157,english language,350
+158,spanish,300
+159,spanish language,180
+160,french,280
+161,french language,150
+162,german,250
+163,german language,130
+164,japanese,270
+165,japanese language,140
+166,chinese,290
+167,mandarin,200
+168,mandarin chinese,150
+169,cybersecurity,600
+170,cyber security,580
+171,information security,250
+172,infosec,200
+173,network security,220
+174,cloud computing,500
+175,cloud,450
+176,aws,400
+177,amazon web services,150
+178,azure,350
+179,microsoft azure,120
+180,google cloud,300
+181,gcp,180
+182,devops,450
+183,dev ops,200
+184,blockchain,400
+185,crypto,350
+186,cryptocurrency,380
+187,bitcoin,300
+188,btc,250
+189,ethereum,280
+190,eth,200
+191,web development,700
+192,web dev,350
+193,frontend development,400
+194,frontend,380
+195,backend development,380
+196,backend,360
+197,fullstack,300
+198,full stack,280
+199,react,450
+200,reactjs,430
+201,python,800
+202,python programming,400
+203,javascript,700
+204,js,500
+205,typescript,400
+206,ts,200
+207,java,600
+208,java programming,200
+209,golang,300
+210,go programming,150
+211,rust,280
+212,rust programming,100
+213,database,500
+214,databases,480
+215,sql,450
+216,nosql,300
+217,postgresql,250
+218,postgres,240
+219,mongodb,280
+220,data engineering,400
+221,data pipelines,200
+222,etl,150
+223,robotics,350
+224,robot,250
+225,automation,400
+226,iot,300
+227,internet of things,280
+228,embedded systems,180
+229,hardware,300
+230,computer hardware,200
+231,networking,350
+232,computer networking,200
+233,operating systems,300
+234,os,200
+235,linux,450
+236,unix,200
+237,windows,350
+238,macos,200
+239,docker,400
+240,containers,250
+241,kubernetes,350
+242,k8s,200
+243,agile,400
+244,scrum,300
+245,kanban,200
+246,testing,350
+247,software testing,300
+248,qa,200
+249,quality assurance,280
+250,test automation,180

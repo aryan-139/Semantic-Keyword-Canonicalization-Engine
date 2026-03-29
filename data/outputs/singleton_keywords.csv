@@ -1,0 +1,38 @@
+keyword_id,original_spelling,content_tagged_to
+6,phyics,20
+14,bio,300
+28,dl,150
+39,calc,80
+48,prob,90
+51,econ,220
+57,fintech,180
+60,bookkeeping,90
+65,philosophy,440
+67,hist,110
+74,lit,150
+94,mech eng,60
+97,civil engineering,180
+104,nursing,280
+105,nutrition,320
+106,dietetics,80
+108,public health,250
+114,yoga,350
+121,entrepreneurship,450
+125,biz,150
+128,leadership,500
+129,project management,400
+130,product management,380
+139,photographie,50
+147,copywriting,300
+150,journalism,350
+151,public speaking,300
+172,infosec,200
+181,gcp,180
+197,fullstack,300
+198,full stack,280
+222,etl,150
+228,embedded systems,180
+237,windows,350
+241,kubernetes,350
+242,k8s,200
+245,kanban,200

@@ -2,7 +2,6 @@
 # Cached ML artifacts (large binary files — do not commit)
 artifacts/
 # Pipeline outputs (generated — do not commit)
-data/outputs/
 data/processed/
 # Environment
 .env

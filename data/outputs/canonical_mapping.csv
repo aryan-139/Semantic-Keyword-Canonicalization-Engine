@@ -1,0 +1,251 @@
+keyword_id,original_spelling,canonical_keyword_id,canonical_spelling,cluster_id,is_singleton
+21,programming,21,programming,c_000000,False
+22,coding,21,programming,c_000000,False
+23,code,21,programming,c_000000,False
+145,writing,21,programming,c_000000,False
+146,content writing,21,programming,c_000000,False
+148,blogging,21,programming,c_000000,False
+149,blog,21,programming,c_000000,False
+154,language learning,21,programming,c_000000,False
+155,linguistics,21,programming,c_000000,False
+156,english,21,programming,c_000000,False
+157,english language,21,programming,c_000000,False
+158,spanish,21,programming,c_000000,False
+159,spanish language,21,programming,c_000000,False
+162,german,21,programming,c_000000,False
+163,german language,21,programming,c_000000,False
+201,python,21,programming,c_000000,False
+202,python programming,21,programming,c_000000,False
+203,javascript,21,programming,c_000000,False
+207,java,21,programming,c_000000,False
+208,java programming,21,programming,c_000000,False
+209,golang,21,programming,c_000000,False
+210,go programming,21,programming,c_000000,False
+211,rust,21,programming,c_000000,False
+212,rust programming,21,programming,c_000000,False
+213,database,21,programming,c_000000,False
+214,databases,21,programming,c_000000,False
+215,sql,21,programming,c_000000,False
+216,nosql,21,programming,c_000000,False
+217,postgresql,21,programming,c_000000,False
+218,postgres,21,programming,c_000000,False
+219,mongodb,21,programming,c_000000,False
+17,computer science,25,machine learning,c_000001,False
+18,cs,25,machine learning,c_000001,False
+19,comp sci,25,machine learning,c_000001,False
+20,computing,25,machine learning,c_000001,False
+25,machine learning,25,machine learning,c_000001,False
+26,ml,25,machine learning,c_000001,False
+27,deep learning,25,machine learning,c_000001,False
+29,artificial intelligence,25,machine learning,c_000001,False
+30,ai,25,machine learning,c_000001,False
+31,data science,25,machine learning,c_000001,False
+32,data sci,25,machine learning,c_000001,False
+33,data analytics,25,machine learning,c_000001,False
+34,data analysis,25,machine learning,c_000001,False
+35,statistics,25,machine learning,c_000001,False
+36,stats,25,machine learning,c_000001,False
+37,statistical analysis,25,machine learning,c_000001,False
+47,probability,25,machine learning,c_000001,False
+49,probability theory,25,machine learning,c_000001,False
+55,finance,25,machine learning,c_000001,False
+56,financial analysis,25,machine learning,c_000001,False
+135,seo,25,machine learning,c_000001,False
+136,search engine optimization,25,machine learning,c_000001,False
+220,data engineering,25,machine learning,c_000001,False
+221,data pipelines,25,machine learning,c_000001,False
+223,robotics,25,machine learning,c_000001,False
+224,robot,25,machine learning,c_000001,False
+225,automation,25,machine learning,c_000001,False
+24,software development,191,web development,c_000002,False
+85,design,191,web development,c_000002,False
+86,graphic design,191,web development,c_000002,False
+87,web design,191,web development,c_000002,False
+88,ux design,191,web development,c_000002,False
+89,ui design,191,web development,c_000002,False
+90,product design,191,web development,c_000002,False
+182,devops,191,web development,c_000002,False
+183,dev ops,191,web development,c_000002,False
+191,web development,191,web development,c_000002,False
+192,web dev,191,web development,c_000002,False
+193,frontend development,191,web development,c_000002,False
+194,frontend,191,web development,c_000002,False
+195,backend development,191,web development,c_000002,False
+196,backend,191,web development,c_000002,False
+199,react,191,web development,c_000002,False
+200,reactjs,191,web development,c_000002,False
+204,js,191,web development,c_000002,False
+205,typescript,191,web development,c_000002,False
+206,ts,191,web development,c_000002,False
+91,engineering,91,engineering,c_000003,False
+92,eng,91,engineering,c_000003,False
+93,mechanical engineering,91,engineering,c_000003,False
+95,electrical engineering,91,engineering,c_000003,False
+96,elec eng,91,engineering,c_000003,False
+98,software engineering,91,engineering,c_000003,False
+99,software eng,91,engineering,c_000003,False
+246,testing,91,engineering,c_000003,False
+247,software testing,91,engineering,c_000003,False
+248,qa,91,engineering,c_000003,False
+249,quality assurance,91,engineering,c_000003,False
+250,test automation,91,engineering,c_000003,False
+13,biology,61,psychology,c_000004,False
+15,biologie,61,psychology,c_000004,False
+16,biological science,61,psychology,c_000004,False
+61,psychology,61,psychology,c_000004,False
+62,psych,61,psychology,c_000004,False
+63,psychological science,61,psychology,c_000004,False
+64,cognitive psychology,61,psychology,c_000004,False
+100,medical science,61,psychology,c_000004,False
+101,medicine,61,psychology,c_000004,False
+102,med,61,psychology,c_000004,False
+103,clinical medicine,61,psychology,c_000004,False
+107,health science,61,psychology,c_000004,False
+1,mathematics,42,linear algebra,c_000005,False
+2,maths,42,linear algebra,c_000005,False
+3,math,42,linear algebra,c_000005,False
+4,maths education,42,linear algebra,c_000005,False
+38,calculus,42,linear algebra,c_000005,False
+40,differential calculus,42,linear algebra,c_000005,False
+41,algebra,42,linear algebra,c_000005,False
+42,linear algebra,42,linear algebra,c_000005,False
+43,abstract algebra,42,linear algebra,c_000005,False
+44,geometry,42,linear algebra,c_000005,False
+115,meditation,118,mental health,c_000006,False
+116,mindfulness,118,mental health,c_000006,False
+117,wellness,118,mental health,c_000006,False
+118,mental health,118,mental health,c_000006,False
+119,mental wellness,118,mental health,c_000006,False
+120,wellbeing,118,mental health,c_000006,False
+169,cybersecurity,169,cybersecurity,c_000007,False
+170,cyber security,169,cybersecurity,c_000007,False
+171,information security,169,cybersecurity,c_000007,False
+173,network security,169,cybersecurity,c_000007,False
+231,networking,169,cybersecurity,c_000007,False
+232,computer networking,169,cybersecurity,c_000007,False
+140,videography,143,cinema,c_000008,False
+141,video production,143,cinema,c_000008,False
+142,filmmaking,143,cinema,c_000008,False
+143,cinema,143,cinema,c_000008,False
+144,film studies,143,cinema,c_000008,False
+233,operating systems,235,linux,c_000009,False
+234,os,235,linux,c_000009,False
+235,linux,235,linux,c_000009,False
+236,unix,235,linux,c_000009,False
+238,macos,235,linux,c_000009,False
+184,blockchain,184,blockchain,c_000010,False
+185,crypto,184,blockchain,c_000010,False
+186,cryptocurrency,184,blockchain,c_000010,False
+187,bitcoin,184,blockchain,c_000010,False
+188,btc,184,blockchain,c_000010,False
+109,fitness,109,fitness,c_000011,False
+110,exercise science,109,fitness,c_000011,False
+111,gym,109,fitness,c_000011,False
+112,workout,109,fitness,c_000011,False
+113,exercise,109,fitness,c_000011,False
+176,aws,176,aws,c_000012,False
+177,amazon web services,176,aws,c_000012,False
+178,azure,176,aws,c_000012,False
+179,microsoft azure,176,aws,c_000012,False
+50,economics,50,economics,c_000013,False
+52,economic theory,50,economics,c_000013,False
+53,microeconomics,50,economics,c_000013,False
+54,macroeconomics,50,economics,c_000013,False
+9,chemistry,9,chemistry,c_000014,False
+10,chem,9,chemistry,c_000014,False
+11,chemisty,9,chemistry,c_000014,False
+12,chemical science,9,chemistry,c_000014,False
+77,music,77,music,c_000015,False
+78,musical theory,77,music,c_000015,False
+79,music theory,77,music,c_000015,False
+80,music education,77,music,c_000015,False
+81,art,81,art,c_000016,False
+82,arts,81,art,c_000016,False
+83,fine art,81,art,c_000016,False
+84,visual art,81,art,c_000016,False
+131,marketing,131,marketing,c_000017,False
+132,digital marketing,131,marketing,c_000017,False
+133,social media marketing,131,marketing,c_000017,False
+134,content marketing,131,marketing,c_000017,False
+5,physics,5,physics,c_000018,False
+7,physic,5,physics,c_000018,False
+8,physical science,5,physics,c_000018,False
+66,history,66,history,c_000019,False
+68,world history,66,history,c_000019,False
+69,historical studies,66,history,c_000019,False
+70,geography,70,geography,c_000020,False
+71,geo,70,geography,c_000020,False
+72,geographics,70,geography,c_000020,False
+73,literature,73,literature,c_000021,False
+75,literary studies,73,literature,c_000021,False
+76,english literature,73,literature,c_000021,False
+124,business,124,business,c_000022,False
+126,business management,124,business,c_000022,False
+127,management,124,business,c_000022,False
+166,chinese,166,chinese,c_000023,False
+167,mandarin,166,chinese,c_000023,False
+168,mandarin chinese,166,chinese,c_000023,False
+174,cloud computing,174,cloud computing,c_000024,False
+175,cloud,174,cloud computing,c_000024,False
+180,google cloud,174,cloud computing,c_000024,False
+45,trigonometry,45,trigonometry,c_000025,False
+46,trig,45,trigonometry,c_000025,False
+58,accounting,58,accounting,c_000026,False
+59,accountancy,58,accounting,c_000026,False
+122,startup,122,startup,c_000027,False
+123,startups,122,startup,c_000027,False
+137,photography,137,photography,c_000028,False
+138,photo,137,photography,c_000028,False
+152,communication,152,communication,c_000029,False
+153,communication skills,152,communication,c_000029,False
+160,french,160,french,c_000030,False
+161,french language,160,french,c_000030,False
+164,japanese,164,japanese,c_000031,False
+165,japanese language,164,japanese,c_000031,False
+189,ethereum,189,ethereum,c_000032,False
+190,eth,189,ethereum,c_000032,False
+226,iot,226,iot,c_000033,False
+227,internet of things,226,iot,c_000033,False
+229,hardware,229,hardware,c_000034,False
+230,computer hardware,229,hardware,c_000034,False
+239,docker,239,docker,c_000035,False
+240,containers,239,docker,c_000035,False
+243,agile,243,agile,c_000036,False
+244,scrum,243,agile,c_000036,False
+6,phyics,6,phyics,s_00000006,True
+14,bio,14,bio,s_00000014,True
+28,dl,28,dl,s_00000028,True
+39,calc,39,calc,s_00000039,True
+48,prob,48,prob,s_00000048,True
+51,econ,51,econ,s_00000051,True
+57,fintech,57,fintech,s_00000057,True
+60,bookkeeping,60,bookkeeping,s_00000060,True
+65,philosophy,65,philosophy,s_00000065,True
+67,hist,67,hist,s_00000067,True
+74,lit,74,lit,s_00000074,True
+94,mech eng,94,mech eng,s_00000094,True
+97,civil engineering,97,civil engineering,s_00000097,True
+104,nursing,104,nursing,s_00000104,True
+105,nutrition,105,nutrition,s_00000105,True
+106,dietetics,106,dietetics,s_00000106,True
+108,public health,108,public health,s_00000108,True
+114,yoga,114,yoga,s_00000114,True
+121,entrepreneurship,121,entrepreneurship,s_00000121,True
+125,biz,125,biz,s_00000125,True
+128,leadership,128,leadership,s_00000128,True
+129,project management,129,project management,s_00000129,True
+130,product management,130,product management,s_00000130,True
+139,photographie,139,photographie,s_00000139,True
+147,copywriting,147,copywriting,s_00000147,True
+150,journalism,150,journalism,s_00000150,True
+151,public speaking,151,public speaking,s_00000151,True
+172,infosec,172,infosec,s_00000172,True
+181,gcp,181,gcp,s_00000181,True
+197,fullstack,197,fullstack,s_00000197,True
+198,full stack,198,full stack,s_00000198,True
+222,etl,222,etl,s_00000222,True
+228,embedded systems,228,embedded systems,s_00000228,True
+237,windows,237,windows,s_00000237,True
+241,kubernetes,241,kubernetes,s_00000241,True
+242,k8s,242,k8s,s_00000242,True
+245,kanban,245,kanban,s_00000245,True
